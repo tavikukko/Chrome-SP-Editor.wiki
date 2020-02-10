@@ -1,0 +1,1 @@
+This application does not collect or transmit any user’s personal information. No personal information is used, stored, secured or disclosed by this application.
